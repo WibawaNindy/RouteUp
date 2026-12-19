@@ -46,7 +46,7 @@ fun StatusDot(ok: Boolean) = Box(Modifier.size(10.dp).background(if (ok) OkGreen
 
 @Composable
 fun RoadUpLogo(height: Dp = 37.dp) = Image(
-    painterResource(R.drawable.roadup_logo), contentDescription = "RoadUp",
+    painterResource(R.drawable.routeup_logo), contentDescription = "RoadUp",
     modifier = Modifier.height(height).aspectRatio(240f / 218f),
 )
 
