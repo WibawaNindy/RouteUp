@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Intercom" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#14173F</item>
+        <item name="android:statusBarColor">#14173F</item>
+        <item name="android:navigationBarColor">#14173F</item>
+    </style>
+</resources>
